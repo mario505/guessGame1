@@ -33,7 +33,7 @@ const styles = StyleSheet.create({
     padding: 16,
     marginTop: 100,
     borderRadius: 8,
-    backgroundColor: "#4e0329",
+    backgroundColor: "#3b021f",
     elevation: 4,
     shadowColor: "black",
     shadowOffset: { width: 0, height: 2 },
