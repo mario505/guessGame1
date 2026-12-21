@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { StyleSheet, ImageBackground, SafeAreaView } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
-import Colors from "./constants/colors.js";
+import { useFonts } from "expo-font";
 
+import Colors from "./constants/colors.js";
 import StartGameScreen from "./screens/StartGameScreen.js";
 import GameScreen from "./screens/GameScreen.js";
 import GameOverScreen from "./screens/GameOverScreen.js";
@@ -10,6 +11,14 @@ import GameOverScreen from "./screens/GameOverScreen.js";
 export default function App() {
   const [userNumber, setUserNumber] = useState();
   const [gameIsOver, setGameIsOver] = useState(true);
+
+  const [fontsLoaded] = useFonts({
+    "open-sans": require("./assets/fonts/OpenSans-Regular.ttf"),
+    "open-sans-bold": require("./assets/fonts/OpenSans-Bold.ttf"),
+  });
+
+  if (!fontsLoaded) {
+  }
 
   function pickedNumberHandler(pickedNumber) {
     setUserNumber(pickedNumber);
